@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - "security/**"
+      - "release/**"
 
 permissions:
   contents: read
