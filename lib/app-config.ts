@@ -24,7 +24,7 @@ function readEnv(name: string, fallback = "") {
   return process.env[name] || fallback;
 }
 
-const defaultName = "Aplicativo";
+const defaultName = "Bingo Porto";
 const defaultDescription = "PWA mobile-first para acesso rapido a plataforma.";
 
 export const appConfig: AppConfig = {
